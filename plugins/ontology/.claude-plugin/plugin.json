@@ -1,0 +1,44 @@
+{
+  "name": "ontology",
+  "displayName": "Ontology",
+  "version": "0.1.0",
+  "description": "A typed personal ontology (schema-checked YAML graph plus an Obsidian vault) that Claude can search, use and update, recording only with your consent.",
+  "author": {
+    "name": "Sergio Farfan",
+    "url": "https://github.com/sergio-farfan"
+  },
+  "homepage": "https://github.com/sergio-farfan/ontology-plugin",
+  "repository": "https://github.com/sergio-farfan/ontology-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ontology",
+    "knowledge-graph",
+    "memory",
+    "obsidian",
+    "yaml"
+  ],
+  "network": {
+    "hosts": []
+  },
+  "userConfig": {
+    "ontology_dir": {
+      "type": "directory",
+      "title": "Ontology folder",
+      "description": "Folder holding the ontology (schema.yaml, graph files, NOTES). /ontology:setup creates it when it is empty.",
+      "default": "~/projects/ontology",
+      "required": true
+    },
+    "ask_at_stop": {
+      "type": "boolean",
+      "title": "Ask at the end of a session",
+      "description": "Once per longer, attended session, Claude asks whether to record it in the ontology.",
+      "default": false
+    },
+    "session_inbox": {
+      "type": "boolean",
+      "title": "Queue finished sessions",
+      "description": "When an attended session with 5 or more prompts ends, add a pointer to it in <ontology folder>/inbox.md for /ontology:inbox. No content is copied.",
+      "default": false
+    }
+  }
+}

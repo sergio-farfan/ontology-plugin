@@ -1,0 +1,45 @@
+# Ontology schema: the classes (entity types) and relation types the graph files may use.
+# build.py rejects anything not listed here. Add a class or relation type here first, then use it.
+
+classes:
+  Person:        a human; role in attrs
+  Team:          a group of people
+  Organization:  a company, customer, vendor or community
+  Project:       a piece of work with a goal and an end
+  Repository:    a source repository
+  Service:       an application, service or component that runs
+  Host:          a machine, VM or laptop
+  Tool:          a script, CLI, runner or application used to do the work
+  Config:        a configuration file or setting that changes behaviour
+  Document:      a report, guide, spec, ticket, email or record
+  Concept:       a reusable idea, term, behaviour or gotcha
+  Decision:      a choice that was made, with its date and reason
+  Option:        an alternative that was considered
+  Lesson:        a working rule learned the hard way
+  Incident:      something that went wrong
+  Finding:       an established fact or root cause
+  Change:        a change made or ready, with a date
+  OpenItem:      an unresolved question, blocker or agreed next step
+
+relations:
+  part_of:         X is contained in Y
+  depends_on:      X needs Y to work
+  uses:            X uses Y
+  implements:      X implements Y
+  runs_on:         service X runs on host Y
+  owned_by:        X is owned or run by person/team Y
+  member_of:       person X belongs to team Y
+  documented_in:   X is recorded in document Y
+  decided_by:      decision X was taken by person Y
+  chooses:         decision X picks option Y
+  rejects:         decision X turns down option Y
+  supersedes:      X replaces Y
+  caused_by:       incident X was caused by finding/change Y
+  fixed_by:        incident X was fixed by change Y
+  explained_by:    X is explained by concept Y
+  led_to:          X led to Y
+  changed:         change X modified Y
+  concerns:        finding, open item, option or decision X is about Y
+  contradicts:     evidence X weakens claim Y
+  instance_of:     X is an example of concept/lesson Y
+  related_to:      weak link; use only when no other type fits

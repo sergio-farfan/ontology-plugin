@@ -1,0 +1,8 @@
+# Domain file: one file per domain (project, engagement, area of work).
+# Entities: stable kebab-case ids, a class from schema.yaml, a label, optional attrs.
+# Relations: [subject-id, relation-type, object-id].
+domain: general
+
+entities: []
+
+relations: []

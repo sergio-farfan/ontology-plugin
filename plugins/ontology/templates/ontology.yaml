@@ -1,0 +1,9 @@
+# Layout of this ontology folder, read by the ontology engine (build.py / ontology-plugin)
+format: 1
+schema: schema.yaml
+graph_files:
+- graphs/*.yaml
+default_domain: general
+narratives:
+  pattern: NOTES-<domain>.md
+exports: exports
